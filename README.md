@@ -1,6 +1,6 @@
 # Maelos Software Homebrew tap
 
-Mac apps from [Maelos Software](https://github.com/maelos-software), for installation with
+Apps and tools from [Maelos Software](https://github.com/maelos-software), for installation with
 [Homebrew](https://brew.sh).
 
 | App                                                                       | Name                |
