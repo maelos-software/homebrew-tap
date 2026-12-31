@@ -3,9 +3,17 @@
 Mac apps from [Maelos Software](https://github.com/maelos-software), for installation with
 [Homebrew](https://brew.sh).
 
-| App                                                                             | Install                                                     |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| [Airfoil Reconnect](https://github.com/maelos-software/airfoil-reconnect)       | `brew install --cask maelos-software/tap/airfoil-reconnect` |
+| App                                                                       | Name                |
+| ------------------------------------------------------------------------- | ------------------- |
+| [Airfoil Reconnect](https://github.com/maelos-software/airfoil-reconnect) | `airfoil-reconnect` |
+
+Homebrew asks you to trust an app from outside its own catalog once.
+
+```bash
+brew tap maelos-software/tap
+brew trust --cask maelos-software/tap/airfoil-reconnect
+brew install --cask airfoil-reconnect
+```
 
 `brew upgrade` installs new versions.
 
