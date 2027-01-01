@@ -6,8 +6,9 @@ Apps and tools from [Maelos Software](https://github.com/maelos-software), for i
 | App                                                                       | Name                |
 | ------------------------------------------------------------------------- | ------------------- |
 | [Airfoil Reconnect](https://github.com/maelos-software/airfoil-reconnect) | `airfoil-reconnect` |
+| [UltraFine Wake](https://github.com/maelos-software/ultrafine-wake)       | `ultrafine-wake`    |
 
-Homebrew asks you to trust an app from outside its own catalog once.
+Homebrew asks you to trust an app from outside its own catalog once. Use the name of the app you want.
 
 ```bash
 brew tap maelos-software/tap
