@@ -1,6 +1,6 @@
 cask "airfoil-reconnect" do
-  version "1.0.0"
-  sha256 "7ebffd5df86c830b4efe8c52d51d444509368539cb0c2b82c2add905a2f64445"
+  version "1.1.0"
+  sha256 "6aa7a46f636fadc4cdfa57d9e95b8308548b914ae81749e6ee2ee90899ee79a1"
 
   url "https://github.com/maelos-software/airfoil-reconnect/releases/download/v#{version}/Airfoil-Reconnect-#{version}.zip"
   name "Airfoil Reconnect"
