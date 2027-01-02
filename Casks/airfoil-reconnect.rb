@@ -5,7 +5,7 @@ cask "airfoil-reconnect" do
   url "https://github.com/maelos-software/airfoil-reconnect/releases/download/v#{version}/Airfoil-Reconnect-#{version}.zip"
   name "Airfoil Reconnect"
   desc "Reconnects Sonos speakers that are connected in Airfoil but play no sound"
-  homepage "https://github.com/maelos-software/airfoil-reconnect"
+  homepage "https://maelos.com/airfoil-reconnect/"
 
   livecheck do
     url :url

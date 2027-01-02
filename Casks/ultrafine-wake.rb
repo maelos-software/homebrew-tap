@@ -5,7 +5,7 @@ cask "ultrafine-wake" do
   url "https://github.com/maelos-software/ultrafine-wake/releases/download/v#{version}/UltraFine-Wake-#{version}.zip"
   name "UltraFine Wake"
   desc "Sets the brightness of LG UltraFine monitors again after an unlock"
-  homepage "https://github.com/maelos-software/ultrafine-wake"
+  homepage "https://maelos.com/ultrafine-wake/"
 
   livecheck do
     url :url
